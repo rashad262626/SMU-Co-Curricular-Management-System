@@ -1,0 +1,64 @@
+<odoo>
+    <record id="program_list" model="ir.ui.view">
+        <field name="name">smu.co.program.list</field><field name="model">smu.co.program</field>
+        <field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="active"/></list></field>
+    </record>
+    <record id="program_form" model="ir.ui.view">
+        <field name="name">smu.co.program.form</field><field name="model">smu.co.program</field>
+        <field name="arch" type="xml"><form string="Co-Curricular Program"><sheet><group><field name="code"/><field name="name"/><field name="active"/></group><group><field name="description"/></group></sheet></form></field>
+    </record>
+
+    <record id="account_list" model="ir.ui.view">
+        <field name="name">smu.co.account.list</field><field name="model">smu.co.account</field>
+        <field name="arch" type="xml"><list><field name="name"/><field name="username"/><field name="role"/><field name="program_id"/><field name="track"/><field name="year"/><field name="semester"/><field name="active"/></list></field>
+    </record>
+    <record id="account_form" model="ir.ui.view">
+        <field name="name">smu.co.account.form</field><field name="model">smu.co.account</field>
+        <field name="arch" type="xml"><form string="Portal Account"><sheet><group><group><field name="name"/><field name="username"/><field name="role"/><field name="password" password="True" string="New / Reset Password"/><field name="active"/></group><group><field name="student_number"/><field name="email"/><field name="program_id"/><field name="track"/><field name="year"/><field name="semester"/></group></group><group string="Assigned Supervisors (students)"><field name="supervisor_ids" widget="many2many_tags"/></group><group string="Portal Permissions" groups="base.group_system"><field name="permission_group_id" domain="[('role','=',role)]"/><div class="text-muted" colspan="2">Inherit follows the group; Allow and Deny override it.</div><group><group string="Dashboard"><field name="perm_dashboard_view"/><field name="perm_dashboard_menu"/></group><group string="Programs"><field name="perm_programs_view"/><field name="perm_programs_menu"/><field name="perm_programs_create"/></group><group string="Students"><field name="perm_students_view"/><field name="perm_students_menu"/><field name="perm_students_create"/><field name="perm_students_edit"/></group><group string="Supervisors"><field name="perm_supervisors_view"/><field name="perm_supervisors_menu"/><field name="perm_supervisors_create"/></group><group string="Tasks"><field name="perm_tasks_view"/><field name="perm_tasks_menu"/><field name="perm_tasks_create"/><field name="perm_tasks_edit"/></group><group string="Task Briefs"><field name="perm_task_briefs_view"/><field name="perm_task_briefs_menu"/><field name="perm_task_briefs_create"/><field name="perm_task_briefs_edit"/></group><group string="Skills"><field name="perm_skills_view"/><field name="perm_skills_menu"/></group><group string="Workshops"><field name="perm_workshops_view"/><field name="perm_workshops_menu"/><field name="perm_workshops_create"/><field name="perm_workshops_edit"/></group><group string="Other actions"><field name="perm_submit"/><field name="perm_assess"/><field name="perm_reassess"/><field name="perm_register"/><field name="perm_evidence"/></group></group></group></sheet></form></field>
+    </record>
+
+    <record id="task_template_list" model="ir.ui.view">
+        <field name="name">smu.co.task.template.list</field><field name="model">smu.co.task.template</field>
+        <field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="program_id"/><field name="track"/><field name="when"/><field name="regular_only"/><field name="pass_rule"/></list></field>
+    </record>
+    <record id="task_template_form" model="ir.ui.view">
+        <field name="name">smu.co.task.template.form</field><field name="model">smu.co.task.template</field>
+        <field name="arch" type="xml"><form><sheet><group><field name="code"/><field name="name"/><field name="program_id"/><field name="track"/><field name="when"/><field name="regular_only"/><field name="safety_required"/></group><group><field name="instructions"/><field name="evidence_required"/><field name="pass_rule"/></group></sheet></form></field>
+    </record>
+
+    <record id="task_list" model="ir.ui.view">
+        <field name="name">smu.co.task.list</field><field name="model">smu.co.task</field>
+        <field name="arch" type="xml"><list><field name="template_id"/><field name="student_id"/><field name="supervisor_id"/><field name="due_date"/><field name="state"/><field name="grade"/><field name="level"/></list></field>
+    </record>
+    <record id="task_form" model="ir.ui.view">
+        <field name="name">smu.co.task.form</field><field name="model">smu.co.task</field>
+        <field name="arch" type="xml"><form><header><button name="action_assess" type="object" string="Record Grade" class="btn-primary" invisible="state != 'submitted'"/><button name="action_request_reassessment" type="object" string="Schedule Reassessment" invisible="state != 'not_passed' or reassessment_used"/><field name="state" widget="statusbar" statusbar_visible="assigned,submitted,reassessment,passed,not_passed"/></header><sheet><group><group><field name="template_id"/><field name="student_id"/><field name="supervisor_id"/><field name="assigned_date"/><field name="due_date"/></group><group><field name="grade" readonly="1"/><field name="level" readonly="1"/><field name="assessor_signed_at" readonly="1"/><field name="reassessment_date"/><field name="reassessment_used" readonly="1"/></group></group><notebook><page string="Evidence"><field name="submission_ids"><list><field name="filename"/><field name="submitted_at"/><field name="note"/></list></field></page><page string="Assessment Rubric"><group><field name="technical"/><field name="practical"/><field name="evidence_score"/><field name="problem_solving"/><field name="communication"/><field name="safety_passed"/><field name="pass_rule_met"/><field name="independence"/><field name="contribution"/><field name="strength"/><field name="feedback"/><field name="next_target"/></group></page></notebook></sheet></form></field>
+    </record>
+
+    <record id="workshop_list" model="ir.ui.view">
+        <field name="name">smu.co.workshop.list</field><field name="model">smu.co.workshop</field>
+        <field name="arch" type="xml"><list><field name="name"/><field name="program_id"/><field name="start_at"/><field name="end_at"/><field name="venue"/><field name="capacity"/><field name="active"/></list></field>
+    </record>
+    <record id="workshop_form" model="ir.ui.view">
+        <field name="name">smu.co.workshop.form</field><field name="model">smu.co.workshop</field>
+        <field name="arch" type="xml"><form string="Workshop"><sheet><group><group><field name="name"/><field name="program_id"/><field name="venue"/><field name="capacity"/><field name="active"/></group><group><field name="start_at"/><field name="end_at"/><field name="evidence_required"/></group></group><group><field name="description"/></group><group string="Registered Students"><field name="participant_ids" widget="many2many_tags"/></group></sheet></form></field>
+    </record>
+
+    <record id="program_action" model="ir.actions.act_window"><field name="name">Programs</field><field name="res_model">smu.co.program</field><field name="view_mode">list,form</field></record>
+    <record id="account_action" model="ir.actions.act_window"><field name="name">Portal Users (Admin / Supervisor / Student)</field><field name="res_model">smu.co.account</field><field name="view_mode">list,form</field></record>
+    <record id="template_action" model="ir.actions.act_window"><field name="name">Task Briefs</field><field name="res_model">smu.co.task.template</field><field name="view_mode">list,form</field></record>
+    <record id="task_action" model="ir.actions.act_window"><field name="name">Student Tasks &amp; Grades</field><field name="res_model">smu.co.task</field><field name="view_mode">list,form</field></record>
+    <record id="workshop_action" model="ir.actions.act_window"><field name="name">Workshops</field><field name="res_model">smu.co.workshop</field><field name="view_mode">list,form</field></record>
+
+    <menuitem id="menu_root" name="SMU CO Administration" sequence="15" groups="base.group_system,co_smu.group_co_administration"/>
+    <menuitem id="menu_programs" name="Programs" parent="menu_root" action="program_action" sequence="5"/>
+    <menuitem id="menu_accounts" name="Portal Users" parent="menu_root" action="account_action" sequence="10"/>
+    <menuitem id="menu_import" name="Import Students (Excel)" parent="menu_root" action="action_import_students" sequence="15" groups="base.group_system"/>
+    <menuitem id="menu_templates" name="Task Briefs" parent="menu_root" action="template_action" sequence="20"/>
+    <menuitem id="menu_tasks" name="Student Tasks &amp; Grades" parent="menu_root" action="task_action" sequence="30"/>
+    <menuitem id="menu_workshops" name="Workshops" parent="menu_root" action="workshop_action" sequence="40"/>
+<record id="permission_group_list" model="ir.ui.view"><field name="name">smu.co.permission.group.list</field><field name="model">smu.co.permission.group</field><field name="arch" type="xml"><list><field name="name"/><field name="role"/></list></field></record>
+<record id="permission_group_form" model="ir.ui.view"><field name="name">smu.co.permission.group.form</field><field name="model">smu.co.permission.group</field><field name="arch" type="xml"><form><sheet><group><field name="name"/><field name="role" readonly="id != False"/><div class="text-muted" colspan="2">Inherit follows the original role defaults.</div></group><group><group string="Dashboard"><field name="perm_dashboard_view"/><field name="perm_dashboard_menu"/></group><group string="Programs"><field name="perm_programs_view"/><field name="perm_programs_menu"/><field name="perm_programs_create"/></group><group string="Students"><field name="perm_students_view"/><field name="perm_students_menu"/><field name="perm_students_create"/><field name="perm_students_edit"/></group><group string="Supervisors"><field name="perm_supervisors_view"/><field name="perm_supervisors_menu"/><field name="perm_supervisors_create"/></group><group string="Tasks"><field name="perm_tasks_view"/><field name="perm_tasks_menu"/><field name="perm_tasks_create"/><field name="perm_tasks_edit"/></group><group string="Task Briefs"><field name="perm_task_briefs_view"/><field name="perm_task_briefs_menu"/><field name="perm_task_briefs_create"/><field name="perm_task_briefs_edit"/></group><group string="Skills"><field name="perm_skills_view"/><field name="perm_skills_menu"/></group><group string="Workshops"><field name="perm_workshops_view"/><field name="perm_workshops_menu"/><field name="perm_workshops_create"/><field name="perm_workshops_edit"/></group><group string="Other actions"><field name="perm_submit"/><field name="perm_assess"/><field name="perm_reassess"/><field name="perm_register"/><field name="perm_evidence"/></group></group></sheet></form></field></record>
+<record id="permission_group_action" model="ir.actions.act_window"><field name="name">Portal Permission Groups</field><field name="res_model">smu.co.permission.group</field><field name="view_mode">list,form</field></record>
+<menuitem id="menu_permission_groups" name="Portal Permission Groups" parent="menu_root" action="permission_group_action" groups="base.group_system" sequence="50"/>
+</odoo>

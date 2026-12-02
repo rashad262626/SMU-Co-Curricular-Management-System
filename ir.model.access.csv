@@ -1,0 +1,18 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_smu_co_account,SMU smu.co.account,model_smu_co_account,base.group_system,1,1,1,1
+access_smu_co_session,SMU smu.co.session,model_smu_co_session,base.group_system,1,1,1,1
+access_smu_co_task_template,SMU smu.co.task.template,model_smu_co_task_template,base.group_system,1,1,1,1
+access_smu_co_task,SMU smu.co.task,model_smu_co_task,base.group_system,1,1,1,1
+access_smu_co_submission,SMU smu.co.submission,model_smu_co_submission,base.group_system,1,1,1,1
+access_co_smu_co_account,SMU CO smu.co.account,model_smu_co_account,co_smu.group_co_administration,1,1,1,1
+access_co_smu_co_session,SMU CO smu.co.session,model_smu_co_session,co_smu.group_co_administration,1,1,1,1
+access_co_smu_co_task_template,SMU CO smu.co.task.template,model_smu_co_task_template,co_smu.group_co_administration,1,1,1,1
+access_co_smu_co_task,SMU CO smu.co.task,model_smu_co_task,co_smu.group_co_administration,1,1,1,1
+access_co_smu_co_submission,SMU CO smu.co.submission,model_smu_co_submission,co_smu.group_co_administration,1,1,1,1
+access_smu_co_program,SMU smu.co.program,model_smu_co_program,base.group_system,1,1,1,1
+access_smu_co_workshop,SMU smu.co.workshop,model_smu_co_workshop,base.group_system,1,1,1,1
+access_co_smu_co_program,SMU CO smu.co.program,model_smu_co_program,co_smu.group_co_administration,1,1,1,1
+access_co_smu_co_workshop,SMU CO smu.co.workshop,model_smu_co_workshop,co_smu.group_co_administration,1,1,1,1
+access_smu_co_branding,SMU Portal Branding Administrators,model_smu_co_branding,base.group_system,1,1,0,0
+access_co_smu_co_branding,SMU Portal Branding CO Administration,model_smu_co_branding,co_smu.group_co_administration,1,1,0,0
+access_co_permission_group_system,CO permission groups,model_smu_co_permission_group,base.group_system,1,1,1,1

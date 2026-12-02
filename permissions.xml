@@ -1,0 +1,5 @@
+<odoo noupdate="1">
+ <record id="permission_admin" model="smu.co.permission.group"><field name="name">Admin</field><field name="role">admin</field><field name="builtin" eval="True"/></record>
+ <record id="permission_supervisor" model="smu.co.permission.group"><field name="name">Supervisor</field><field name="role">supervisor</field><field name="builtin" eval="True"/></record>
+ <record id="permission_student" model="smu.co.permission.group"><field name="name">User / Student</field><field name="role">student</field><field name="builtin" eval="True"/></record>
+</odoo>

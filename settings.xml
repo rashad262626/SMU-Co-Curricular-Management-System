@@ -1,0 +1,26 @@
+<odoo>
+    <record id="res_config_settings_view_form_smu_co" model="ir.ui.view">
+        <field name="name">res.config.settings.form.smu.co</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="SMU CO" name="smu_co" groups="base.group_system">
+                    <block title="Application visibility">
+                        <setting string="Show SMU CO in Odoo apps" help="Hide or show the SMU CO Administration application in the Odoo app launcher. Does not uninstall the module or disable the separate CO portal.">
+                            <field name="smu_co_show_app"/>
+                        </setting>
+                    </block>
+                    <block title="Portal access management">
+                        <setting string="Permission groups" help="Create or edit role-based permission groups and sidebar visibility.">
+                            <button name="%(co_smu.permission_group_action)d" type="action" string="Manage Permission Groups" class="btn-link"/>
+                        </setting>
+                        <setting string="Individual account permissions" help="Open any CO account to assign a group and set personal overrides.">
+                            <button name="%(co_smu.account_action)d" type="action" string="Manage Portal Users" class="btn-link"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

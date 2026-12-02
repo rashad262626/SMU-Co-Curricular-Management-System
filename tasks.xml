@@ -1,0 +1,416 @@
+<odoo><data noupdate="1">
+<record id="task_it_01" model="smu.co.task.template">
+<field name="code">IT-01</field>
+<field name="name">Hardware &amp; OS</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S1</field>
+<field name="instructions">Identify 10 computer components; perform a supervised OS/user setup or virtual equivalent; complete 3 basic troubleshooting scenarios.</field>
+<field name="evidence_required">Checklist, screenshots, short report</field>
+<field name="pass_rule">≥80% checklist; all safety steps passed</field>
+<field name="safety_required">True</field>
+</record>
+<record id="task_it_02" model="smu.co.task.template">
+<field name="code">IT-02</field>
+<field name="name">Python basics</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S1</field>
+<field name="instructions">Submit 3 working programs: calculator, condition-based classifier, and loop/function-based list summary.</field>
+<field name="evidence_required">Source files + 5-minute demo</field>
+<field name="pass_rule">All programs run; ≥60/100</field>
+</record>
+<record id="task_it_03" model="smu.co.task.template">
+<field name="code">IT-03</field>
+<field name="name">Git/GitHub</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S1</field>
+<field name="instructions">Create a repository with README, 5 meaningful commits, one branch and a merge/pull request.</field>
+<field name="evidence_required">Repository + contribution evidence</field>
+<field name="pass_rule">History shows genuine student contribution</field>
+</record>
+<record id="task_it_04" model="smu.co.task.template">
+<field name="code">IT-04</field>
+<field name="name">Website</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Build a responsive 3-page site with navigation, CSS, a validated form and mobile layout.</field>
+<field name="evidence_required">Source files + running demo</field>
+<field name="pass_rule">All pages and form function correctly</field>
+</record>
+<record id="task_it_05" model="smu.co.task.template">
+<field name="code">IT-05</field>
+<field name="name">Database</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Create 3 related tables with keys and submit 8 SQL queries using filtering, joins and aggregation.</field>
+<field name="evidence_required">Schema diagram + SQL file</field>
+<field name="pass_rule">At least 6/8 queries correct</field>
+</record>
+<record id="task_it_06" model="smu.co.task.template">
+<field name="code">IT-06</field>
+<field name="name">Linux/networking</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Complete 10 command-line tasks; explain IP, gateway, DNS and DHCP; diagnose 3 prepared connectivity faults.</field>
+<field name="evidence_required">Command log + fault report</field>
+<field name="pass_rule">≥8/10 commands and ≥2/3 faults correct</field>
+</record>
+<record id="task_it_07" model="smu.co.task.template">
+<field name="code">IT-07</field>
+<field name="name">Foundation project</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Team builds a small student-service website/app. Each student demonstrates one feature and answers assessor questions.</field>
+<field name="evidence_required">Working demo, README, individual viva</field>
+<field name="pass_rule">Requirements met and individual contribution verified</field>
+</record>
+<record id="task_it_08" model="smu.co.task.template">
+<field name="code">IT-08</field>
+<field name="name">Object-oriented program</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y2 S1</field>
+<field name="instructions">Build an application using at least 3 classes, input validation, exception handling and file/database persistence.</field>
+<field name="evidence_required">Code + 5 test cases</field>
+<field name="pass_rule">Core functions work; tests documented</field>
+</record>
+<record id="task_it_09" model="smu.co.task.template">
+<field name="code">IT-09</field>
+<field name="name">Algorithms</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y2 S1</field>
+<field name="instructions">Complete 5 algorithm/data-structure exercises and explain one search/sort method and its efficiency at an introductory level.</field>
+<field name="evidence_required">Code + answers</field>
+<field name="pass_rule">At least 4/5 exercises correct</field>
+</record>
+<record id="task_it_10" model="smu.co.task.template">
+<field name="code">IT-10</field>
+<field name="name">Database application</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y2 S1</field>
+<field name="instructions">Build an app with create/read/update/delete (CRUD) operations, validation and documented schema.</field>
+<field name="evidence_required">Demo + schema + test evidence</field>
+<field name="pass_rule">All CRUD operations work</field>
+</record>
+<record id="task_it_11" model="smu.co.task.template">
+<field name="code">IT-11</field>
+<field name="name">REST API</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y2 S2</field>
+<field name="instructions">Create at least 4 API endpoints, validate input, return appropriate status codes and connect to a database.</field>
+<field name="evidence_required">API test collection + source</field>
+<field name="pass_rule">At least 8/10 test cases pass</field>
+</record>
+<record id="task_it_12" model="smu.co.task.template">
+<field name="code">IT-12</field>
+<field name="name">Mobile app</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y2 S2</field>
+<field name="instructions">Create a mobile prototype with 3 screens, navigation, validation and local/API data handling.</field>
+<field name="evidence_required">Build or demo + test checklist</field>
+<field name="pass_rule">At least 4/5 core tests pass</field>
+</record>
+<record id="task_it_13" model="smu.co.task.template">
+<field name="code">IT-13</field>
+<field name="name">Secure coding</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y2 S2</field>
+<field name="instructions">Find and correct 5 seeded weaknesses in an authorized teaching application; explain validation, access control and secret handling.</field>
+<field name="evidence_required">Before/after evidence + report</field>
+<field name="pass_rule">At least 4/5 issues corrected</field>
+</record>
+<record id="task_it_14" model="smu.co.task.template">
+<field name="code">IT-14</field>
+<field name="name">Pathway project</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y3</field>
+<field name="instructions">AI/Data: analyze a dataset and report 3 findings. Cybersecurity: review supplied lab logs and report 3 alerts. Software: build/test a full-stack feature. Cloud/Networks: deploy and document a service.</field>
+<field name="evidence_required">Project artefact + individual demo</field>
+<field name="pass_rule">Working output, method and findings documented</field>
+</record>
+<record id="task_it_15" model="smu.co.task.template">
+<field name="code">IT-15</field>
+<field name="name">Hackathon</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y3</field>
+<field name="instructions">Submit a problem statement, prototype, feedback from 3 potential users and a 3-minute pitch.</field>
+<field name="evidence_required">Prototype + pitch + contribution record</field>
+<field name="pass_rule">All four deliverables submitted</field>
+</record>
+<record id="task_it_16" model="smu.co.task.template">
+<field name="code">IT-16</field>
+<field name="name">Open-source collaboration</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y3</field>
+<field name="instructions">Submit one reviewed code, test, documentation or issue contribution to an approved project; an internal project may be used if needed.</field>
+<field name="evidence_required">Pull request/issue or review record</field>
+<field name="pass_rule">Contribution is traceable and reviewed</field>
+</record>
+<record id="task_it_17" model="smu.co.task.template">
+<field name="code">IT-17</field>
+<field name="name">Capstone plan</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y4 S1</field>
+<field name="instructions">Submit requirements, scope, work breakdown, timeline, risk register and assigned team roles.</field>
+<field name="evidence_required">Approved project plan</field>
+<field name="pass_rule">All six components approved</field>
+</record>
+<record id="task_it_18" model="smu.co.task.template">
+<field name="code">IT-18</field>
+<field name="name">Internship</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y4</field>
+<field name="instructions">Complete approved placement, keep weekly logs, deliver one defined work output and obtain supervisor feedback.</field>
+<field name="evidence_required">Logbook + employer form + output</field>
+<field name="pass_rule">Placement requirement met; supervisor rating ≥3/5</field>
+</record>
+<record id="task_it_19" model="smu.co.task.template">
+<field name="code">IT-19</field>
+<field name="name">Capstone product</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">it</field>
+<field name="when">Y4 S2</field>
+<field name="instructions">Deliver tested IT solution with requirements, design, version-controlled source, user guide, test results and live demonstration.</field>
+<field name="evidence_required">Product + report + demo + defense</field>
+<field name="pass_rule">≥60/100 and all required deliverables submitted</field>
+</record>
+<record id="task_ce_01" model="smu.co.task.template">
+<field name="code">CE-01</field>
+<field name="name">Safety &amp; instruments</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y1 S1</field>
+<field name="instructions">Pass safety briefing; identify hazards; demonstrate correct multimeter setup and basic measurement under supervision.</field>
+<field name="evidence_required">Safety checklist + observation</field>
+<field name="pass_rule">All critical safety steps passed</field>
+<field name="safety_required">True</field>
+</record>
+<record id="task_ce_02" model="smu.co.task.template">
+<field name="code">CE-02</field>
+<field name="name">Electronics components</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y1 S1</field>
+<field name="instructions">Identify 10 components; build a basic LED/resistor circuit; measure and record voltage/current safely.</field>
+<field name="evidence_required">Circuit photo + readings + explanation</field>
+<field name="pass_rule">Circuit works; readings plausible; safety passed</field>
+<field name="safety_required">True</field>
+</record>
+<record id="task_ce_03" model="smu.co.task.template">
+<field name="code">CE-03</field>
+<field name="name">Arduino / programming</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y1 S1</field>
+<field name="instructions">Program a board or simulator to read one sensor and control one output; comment code and explain logic.</field>
+<field name="evidence_required">Code + wiring diagram + demo</field>
+<field name="pass_rule">Sensor reading and output demonstrated</field>
+</record>
+<record id="task_ce_04" model="smu.co.task.template">
+<field name="code">CE-04</field>
+<field name="name">Digital logic</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Build/simulate 3 logic circuits and verify outputs against truth tables.</field>
+<field name="evidence_required">Circuit files + truth tables</field>
+<field name="pass_rule">All 3 match truth tables</field>
+</record>
+<record id="task_ce_05" model="smu.co.task.template">
+<field name="code">CE-05</field>
+<field name="name">MATLAB signals</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Generate sine and square waves; plot changes in amplitude/frequency; explain the effects of parameter changes.</field>
+<field name="evidence_required">Script + plots + short explanation</field>
+<field name="pass_rule">Required plots correct and explained</field>
+</record>
+<record id="task_ce_06" model="smu.co.task.template">
+<field name="code">CE-06</field>
+<field name="name">Mini communication project</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y1 S2</field>
+<field name="instructions">Build or simulate a simple input-to-output communication demonstration; include a block diagram and test record.</field>
+<field name="evidence_required">Prototype/simulation + diagram + report</field>
+<field name="pass_rule">Demonstrates a defined signal path</field>
+</record>
+<record id="task_ce_07" model="smu.co.task.template">
+<field name="code">CE-07</field>
+<field name="name">Signals &amp; systems</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y2 S1</field>
+<field name="instructions">Generate 3 signals; measure amplitude, period and frequency; interpret plots.</field>
+<field name="evidence_required">Lab sheet + plots</field>
+<field name="pass_rule">Measurements within instructor-set tolerance</field>
+</record>
+<record id="task_ce_08" model="smu.co.task.template">
+<field name="code">CE-08</field>
+<field name="name">Modulation simulation</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y2 S1</field>
+<field name="instructions">Simulate one analog and one digital modulation method; compare plots and explain one trade-off.</field>
+<field name="evidence_required">Simulation files + comparison</field>
+<field name="pass_rule">Both simulations run; comparison technically sound</field>
+</record>
+<record id="task_ce_09" model="smu.co.task.template">
+<field name="code">CE-09</field>
+<field name="name">Measurement task</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y2 S1</field>
+<field name="instructions">Use oscilloscope/signal generator or simulator to capture a waveform; record settings and compare expected/observed results.</field>
+<field name="evidence_required">Lab record + screenshots</field>
+<field name="pass_rule">Correct setup and reasonable interpretation</field>
+</record>
+<record id="task_ce_10" model="smu.co.task.template">
+<field name="code">CE-10</field>
+<field name="name">LAN configuration</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y2 S2</field>
+<field name="instructions">Build a LAN with at least 4 endpoints, assign IPs, verify connectivity and document topology/addressing.</field>
+<field name="evidence_required">Network file + connectivity tests</field>
+<field name="pass_rule">All endpoints communicate as specified</field>
+</record>
+<record id="task_ce_11" model="smu.co.task.template">
+<field name="code">CE-11</field>
+<field name="name">Routing &amp; troubleshooting</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y2 S2</field>
+<field name="instructions">Configure 2 subnets with routing; diagnose 3 seeded faults involving addressing, gateway, cabling or routing.</field>
+<field name="evidence_required">Configuration + fault log</field>
+<field name="pass_rule">Routing works; at least 2/3 faults solved</field>
+</record>
+<record id="task_ce_12" model="smu.co.task.template">
+<field name="code">CE-12</field>
+<field name="name">Wireless design</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y2 S2</field>
+<field name="instructions">Design Wi-Fi for a small office/classroom; specify access-point placement, SSID/security and rationale.</field>
+<field name="evidence_required">Topology + configuration checklist</field>
+<field name="pass_rule">Meets stated coverage/security requirements</field>
+</record>
+<record id="task_ce_13" model="smu.co.task.template">
+<field name="code">CE-13</field>
+<field name="name">RF/antenna investigation</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y3 S1</field>
+<field name="instructions">Compare two antenna types or RF scenarios using approved simulation/data; explain gain, frequency and coverage implications.</field>
+<field name="evidence_required">Plots/data sheet + presentation</field>
+<field name="pass_rule">Uses correct parameters and evidence</field>
+</record>
+<record id="task_ce_14" model="smu.co.task.template">
+<field name="code">CE-14</field>
+<field name="name">Cellular network brief</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y3 S1</field>
+<field name="instructions">Diagram a simplified mobile network and explain key elements; compare two generations at a high level.</field>
+<field name="evidence_required">Diagram + oral questions</field>
+<field name="pass_rule">Diagram coherent; functions explained</field>
+</record>
+<record id="task_ce_15" model="smu.co.task.template">
+<field name="code">CE-15</field>
+<field name="name">Wireless planning</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y3 S1/S2</field>
+<field name="instructions">Given a site map and service requirement, propose coverage/capacity plan and document at least 3 assumptions/constraints.</field>
+<field name="evidence_required">Annotated map/simulation + rationale</field>
+<field name="pass_rule">Plan feasible; assumptions documented</field>
+</record>
+<record id="task_ce_16" model="smu.co.task.template">
+<field name="code">CE-16</field>
+<field name="name">Fiber-optic skills</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y3 S2</field>
+<field name="instructions">Identify fiber components/connectors; demonstrate safe handling; complete or observe approved testing and interpret supplied loss results.</field>
+<field name="evidence_required">Practical checklist + interpretation</field>
+<field name="pass_rule">Safety passed; result correctly interpreted</field>
+<field name="safety_required">True</field>
+</record>
+<record id="task_ce_17" model="smu.co.task.template">
+<field name="code">CE-17</field>
+<field name="name">Fiber network design</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y3 S2</field>
+<field name="instructions">Design fiber layout for a building/campus, showing endpoints, route, components and bill of materials.</field>
+<field name="evidence_required">Diagram + materials list + explanation</field>
+<field name="pass_rule">Design complete and internally consistent</field>
+</record>
+<record id="task_ce_18" model="smu.co.task.template">
+<field name="code">CE-18</field>
+<field name="name">IoT communications</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y3 S2</field>
+<field name="instructions">Connect a sensor to a controller, transmit readings over an approved protocol/network and display data on a dashboard/receiver.</field>
+<field name="evidence_required">Prototype + diagrams + test log</field>
+<field name="pass_rule">Live demonstration transmits and displays data</field>
+</record>
+<record id="task_ce_19" model="smu.co.task.template">
+<field name="code">CE-19</field>
+<field name="name">Advanced network/SDN</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y4 S1</field>
+<field name="instructions">Configure an advanced routing scenario or complete a guided SDN lab; document topology, policy and tests.</field>
+<field name="evidence_required">Configuration/project + report</field>
+<field name="pass_rule">Required connectivity/policy verified</field>
+</record>
+<record id="task_ce_20" model="smu.co.task.template">
+<field name="code">CE-20</field>
+<field name="name">Industry readiness</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y4 S1</field>
+<field name="instructions">Complete workplace safety, technical-reporting and professional-communication exercises; prepare targeted CV and placement plan.</field>
+<field name="evidence_required">Checklist + CV + learning plan</field>
+<field name="pass_rule">All mandatory items complete</field>
+</record>
+<record id="task_ce_21" model="smu.co.task.template">
+<field name="code">CE-21</field>
+<field name="name">Internship</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y4</field>
+<field name="instructions">Complete placement, maintain weekly log, document one technical task and obtain employer evaluation.</field>
+<field name="evidence_required">Logbook + technical report + employer form</field>
+<field name="pass_rule">Placement met; supervisor rating ≥3/5</field>
+</record>
+<record id="task_ce_22" model="smu.co.task.template">
+<field name="code">CE-22</field>
+<field name="name">Capstone system</field>
+<field name="program_id" ref="program_engineering"/>
+<field name="track">ce</field>
+<field name="when">Y4 S2</field>
+<field name="instructions">Design, implement/simulate, test and present a communication system; include requirements, block diagram, configuration/calculations, results and limitations.</field>
+<field name="evidence_required">System/simulation + report + demo + defense</field>
+<field name="pass_rule">≥60/100 and all deliverables submitted</field>
+</record>
+</data></odoo>
